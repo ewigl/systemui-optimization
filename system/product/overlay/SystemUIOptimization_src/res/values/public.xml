@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="bool" name="config_enablePrivacyDot" id="0x7f010000" />
+    <public type="bool" name="config_showActivity" id="0x7f010001" />
+    <public type="dimen" name="keyguard_carrier_text_margin" id="0x7f020000" />
+    <public type="dimen" name="status_bar_padding_end" id="0x7f020001" />
+    <public type="dimen" name="status_bar_padding_start" id="0x7f020002" />
+</resources>

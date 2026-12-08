@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Built-By: Signflinger
+Created-By: Android Gradle 8.0.2
+
+Name: AndroidManifest.xml
+SHA1-Digest: qz3MX8MgPTmy2AW0bjm6g18liMk=
+
+Name: resources.arsc
+SHA1-Digest: +djJNvBM9ajZhDoooImchRAl9WY=
+
