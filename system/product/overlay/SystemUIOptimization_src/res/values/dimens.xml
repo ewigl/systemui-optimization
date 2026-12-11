@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <dimen name="keyguard_carrier_text_margin">6.0dip</dimen>
-    <dimen name="status_bar_padding_end">6.0dip</dimen>
-    <dimen name="status_bar_padding_start">4.0dip</dimen>
-</resources>
